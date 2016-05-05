@@ -1,4 +1,4 @@
-## gpuRcuda 1.0.0
+## gpuRcuda 1.0.x
 
 ### Planned Features
 * `nvMatrix` - gpuRcuda version of `gpuMatrix` from `gpuR` referencing explicit NVIDIA
